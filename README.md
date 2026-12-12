@@ -22,3 +22,9 @@ Entry fee: $0 (free) — reward $2, 10 places paid (1st $0.62)
 - `APPROVED.md` — approval record.
 - `SESSION.md` — preparation record.
 - `README.md` — this file.
+
+## Notes
+
+Written to read like a real refactor commit that got a little too
+honest at 3 a.m. The text is 136 characters, checked offline, and
+the program re-asserts that count on every run.
